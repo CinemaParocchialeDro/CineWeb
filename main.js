@@ -19,24 +19,7 @@ const films = [
     
     
     
-    {
-        title: "SE DOMANI NON TORNO",
-        genre: "Drammatico, Biografico",
-        duration: "107 min",
-        poster: "immagini/GIULIA.jpg",
-        isPremiere: true,
-        showings: [
-            
-           
-            { date: "2026-11-21", time: "16.30" },
-            { date: "2026-11-22", time: "21.00" },
-            { date: "2026-11-25", time: "21.00" },
-
-            
-        ],
-        bookingUrl: "https://ticket.cinebot.it/dro/",
-        note: ""
-    },
+  
     {
         title: "HUNGER GAME: L'ALBA SULLA MIETITURA",
         genre: "Azione, Avventura, Fantasy",
@@ -45,32 +28,14 @@ const films = [
         isPremiere: true,
         showings: [
 
-            { date: "2026-11-19", time: "21.00" },
-            { date: "2026-11-21", time: "21.00" },
-            { date: "2026-11-22", time: "17.30" },
             { date: "2026-11-28", time: "21.00" },
             { date: "2026-11-29", time: "21.00" },
-            
-            
-            
-           
+              
         ],
         bookingUrl: "https://ticket.cinebot.it/dro/",
         note: ""
     },
-    {
-        title: "RAGIONE E SENTIMENTO",
-        genre: "Drammatico",
-        duration: "132 min",
-        poster: "immagini/RAGIONE-E-SENTIMENTO.jpg",
-        showings: [
-            
-             { date: "2026-11-23", time: "21.00" },   
-           
-        ],
-        bookingUrl: "https://ticket.cinebot.it/dro/",
-        note: ""
-    },
+  
       {
         title: "WILDWOOD – I SEGRETI DEL BOSCO PROIBITO",
         genre: "Animazione, Avventura, Fantasy",
@@ -85,6 +50,7 @@ const films = [
         bookingUrl: "https://ticket.cinebot.it/dro/",
         note: ""
     },
+    
      {
         title: "SCROOGE E GLI SPIRITI DEL NATALE",
         genre: "Drammatico, Avventura, Fantasy",
@@ -99,6 +65,7 @@ const films = [
         bookingUrl: "https://ticket.cinebot.it/dro/",
         note: ""
     },
+    
      {
         title: "HEXE: IL REGNO DELLE STREGHE",
         genre: "Animazione, Fantasy",
@@ -113,6 +80,7 @@ const films = [
         bookingUrl: "https://ticket.cinebot.it/dro/",
         note: ""
     },
+    
      {
         title: "TI PRESENTO I FOTTER",
         genre: "Commedia",
@@ -127,6 +95,7 @@ const films = [
         bookingUrl: "https://ticket.cinebot.it/dro/",
         note: ""
     },
+    
     {
         title: "LORENZO - L'INCREDIBILE AVVENTURA DI JOVANOTTI",
         genre: "Drammatico, Musicale",
@@ -140,6 +109,7 @@ const films = [
         bookingUrl: "https://ticket.cinebot.it/dro/",
         note: ""
     },
+    
     {
         title: "DUNE - PARTE TRE",
         genre: "Azione, Drammatico, Fantascienza",
@@ -153,6 +123,7 @@ const films = [
         bookingUrl: "https://ticket.cinebot.it/dro/",
         note: "PROSSIMAMENTE"
     },
+    
     {
         title: "AVENGERS: DOOMSDAY",
         genre: "Azione, Fantascienza",
@@ -166,6 +137,7 @@ const films = [
         bookingUrl: "https://ticket.cinebot.it/dro/",
         note: "PROSSIMAMENTE"
     },
+    
      {
         title: "ANGRY BIRDS 3 : TERREMOTO IN FAMIGLIA",
         genre: "Animazione",
@@ -179,6 +151,7 @@ const films = [
         bookingUrl: "https://ticket.cinebot.it/dro/",
         note: "PROSSIMAMENTE"
     },
+    
      {
         title: "JUMANJI: OPEN WORLD",
         genre: "Avventura, Commedia, Family",
