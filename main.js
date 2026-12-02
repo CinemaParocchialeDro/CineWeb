@@ -17,24 +17,6 @@ const films = [
 
    
     
-    
-    
-  
-    {
-        title: "HUNGER GAME: L'ALBA SULLA MIETITURA",
-        genre: "Azione, Avventura, Fantasy",
-        duration: "158 min",
-        poster: "immagini/HG.jpg",
-        isPremiere: true,
-        showings: [
-
-            { date: "2026-11-28", time: "21.00" },
-            { date: "2026-11-29", time: "21.00" },
-              
-        ],
-        bookingUrl: "https://ticket.cinebot.it/dro/",
-        note: ""
-    },
   
       {
         title: "WILDWOOD – I SEGRETI DEL BOSCO PROIBITO",
