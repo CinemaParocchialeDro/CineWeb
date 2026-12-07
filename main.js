@@ -68,12 +68,16 @@ const films = [
         duration: "150 min",
         poster: "immagini/DUNE-PARTE-3.jpeg",
         showings: [
-            
+
+            { date: "2026-12-19", time: "21.00" },
+            { date: "2026-12-20", time: "17.30" },
+            { date: "2026-12-26", time: "21.00" },
+            { date: "2026-12-27", time: "21.00" },
                
            
         ],
         bookingUrl: "https://ticket.cinebot.it/dro/",
-        note: "PROSSIMAMENTE"
+        note: ""
     },
     
     {
