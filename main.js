@@ -16,37 +16,7 @@ function GalleryWorkInProgress() {
 const films = [
 
    
-    
-  
-      {
-        title: "WILDWOOD – I SEGRETI DEL BOSCO PROIBITO",
-        genre: "Animazione, Avventura, Fantasy",
-        duration: "130 min",
-        poster: "immagini/WILDWOOD – I SEGRETI DEL BOSCO PROIBITO.jpg",
-        showings: [
-            
-            { date: "2026-11-29", time: "17.30" },
-            { date: "2026-12-06", time: "17.30" },
-                       
-        ],
-        bookingUrl: "https://ticket.cinebot.it/dro/",
-        note: ""
-    },
-    
-     {
-        title: "SCROOGE E GLI SPIRITI DEL NATALE",
-        genre: "Drammatico, Avventura, Fantasy",
-        duration: "116 min",
-        poster: "immagini/SCROOGE E GLI SPIRITI DEL NATALE.jpg",
-        showings: [
-            
-            { date: "2026-12-05", time: "21.00" },
-            { date: "2026-12-06", time: "21.00" },
-            
-        ],
-        bookingUrl: "https://ticket.cinebot.it/dro/",
-        note: ""
-    },
+
     
      {
         title: "HEXE: IL REGNO DELLE STREGHE",
