@@ -25,7 +25,6 @@ const films = [
         poster: "immagini/HEXE.jpeg",
         showings: [
             
-            { date: "2026-12-08", time: "17.30" },
             { date: "2026-12-13", time: "17.30" },
                
         ],
