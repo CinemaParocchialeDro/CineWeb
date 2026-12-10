@@ -66,6 +66,7 @@ const films = [
         genre: "Azione, Drammatico, Fantascienza",
         duration: "150 min",
         poster: "immagini/DUNE-PARTE-3.jpeg",
+        isPremiere: true,
         showings: [
 
             { date: "2026-12-19", time: "21.00" },
