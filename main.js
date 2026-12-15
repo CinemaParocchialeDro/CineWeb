@@ -16,50 +16,6 @@ function GalleryWorkInProgress() {
 const films = [
 
    
-
-    
-     {
-        title: "HEXE: IL REGNO DELLE STREGHE",
-        genre: "Animazione, Fantasy",
-        duration: "109 min",
-        poster: "immagini/HEXE.jpeg",
-        showings: [
-            
-            { date: "2026-12-13", time: "17.30" },
-               
-        ],
-        bookingUrl: "https://ticket.cinebot.it/dro/",
-        note: ""
-    },
-    
-     {
-        title: "TI PRESENTO I FOTTER",
-        genre: "Commedia",
-        duration: "105 min",
-        poster: "immagini/TI PRESENTO I FOTTER.png",
-        showings: [
-            
-            { date: "2026-12-12", time: "21.00" },
-            { date: "2026-12-13", time: "21.00" },
-   
-        ],
-        bookingUrl: "https://ticket.cinebot.it/dro/",
-        note: ""
-    },
-    
-    {
-        title: "LORENZO - L'INCREDIBILE AVVENTURA DI JOVANOTTI",
-        genre: "Drammatico, Musicale",
-        duration: "83 min",
-        poster: "immagini/LORENZ.jpg",
-        showings: [
-            
-             { date: "2026-12-14", time: "21.00" }, 
-           
-        ],
-        bookingUrl: "https://ticket.cinebot.it/dro/",
-        note: ""
-    },
     
     {
         title: "DUNE - PARTE TRE",
