@@ -152,9 +152,22 @@ const films = [
 
     {
         title: "I SWEAR - E' PIU FORTE DI ME",
-        genre: "CBiografico, Drammatico",
+        genre: "Biografico, Drammatico",
         duration: "121 min",
         poster: "immagini/i swear.jfif",
+        showings: [
+            
+                  
+        ],
+        bookingUrl: "https://ticket.cinebot.it/dro/",
+        note: "PROSSIMAMENTE"
+    },
+
+    {
+        title: "VIETATO AI MINORATI",
+        genre: "Commedia",
+        duration: "84 min",
+        poster: "immagini/minorati.jpg",
         showings: [
             
                   
