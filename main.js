@@ -83,9 +83,46 @@ const films = [
         ],
         bookingUrl: "https://ticket.cinebot.it/dro/",
         note: ""
+    },
+
+     {
+        title: "IL RE DEI RE",
+        genre: "Animazione",
+        duration: "104 min",
+        poster: "immagini/re dei re.jfif",
+        showings: [
+            
+                  
+        ],
+        bookingUrl: "https://ticket.cinebot.it/dro/",
+        note: "PROSSIMAMENTE"
+    },
+
+    {
+        title: "NELLA GIOIA E NEL DOLORE",
+        genre: "Drammatico",
+        duration: "90 min",
+        poster: "immagini/gioia-dolore.jpg",
+        showings: [
+            
+                  
+        ],
+        bookingUrl: "https://ticket.cinebot.it/dro/",
+        note: "PROSSIMAMENTE"
+    },
+
+    {
+        title: "SALUTE",
+        genre: "Commedia",
+        duration: "97 min",
+        poster: "immagini/salute2.jpeg",
+        showings: [
+            
+                  
+        ],
+        bookingUrl: "https://ticket.cinebot.it/dro/",
+        note: "PROSSIMAMENTE"
     }
-    
-     
 
 ];
 
