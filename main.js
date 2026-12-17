@@ -122,9 +122,49 @@ const films = [
         ],
         bookingUrl: "https://ticket.cinebot.it/dro/",
         note: "PROSSIMAMENTE"
-    }
+    },
 
+    {
+        title: "LA NOTTE DELLE FRAGOLE",
+        genre: "Commedia",
+        duration: "91 min",
+        poster: "immagini/fragole.jpg",
+        showings: [
+            
+                  
+        ],
+        bookingUrl: "https://ticket.cinebot.it/dro/",
+        note: "PROSSIMAMENTE"
+    },
+
+    {
+        title: "BENTORNATI AL SUD",
+        genre: "Commedia",
+        duration: "90 min",
+        poster: "immagini/sud2.jfif",
+        showings: [
+            
+                  
+        ],
+        bookingUrl: "https://ticket.cinebot.it/dro/",
+        note: "PROSSIMAMENTE"
+    },
+
+    {
+        title: "I SWEAR - E' PIU FORTE DI ME",
+        genre: "CBiografico, Drammatico",
+        duration: "121 min",
+        poster: "immagini/i swear.jfif",
+        showings: [
+            
+                  
+        ],
+        bookingUrl: "https://ticket.cinebot.it/dro/",
+        note: "PROSSIMAMENTE"
+    }
+    
 ];
+
 
 // Funzione per formato data
 function formatDate(dateString) {
