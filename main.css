@@ -71,7 +71,7 @@ body {
     position: relative;
     overflow: hidden;
     background: linear-gradient(175deg, rgba(30, 60, 114, 0.9), rgba(42, 82, 152, 0.8), rgba(255, 107, 53, 0.7)),
-    url('./immagini/oratoriolaterale.jpg') center/cover no-repeat;
+        url('./immagini/oratoriolaterale.jpg') center/cover no-repeat;
 }
 
 .hero::before {
@@ -86,8 +86,17 @@ body {
 }
 
 @keyframes pulse {
-    0%, 100% { transform: scale(1); opacity: 0.6; }
-    50% { transform: scale(1.1); opacity: 0.9; }
+
+    0%,
+    100% {
+        transform: scale(1);
+        opacity: 0.6;
+    }
+
+    50% {
+        transform: scale(1.1);
+        opacity: 0.9;
+    }
 }
 
 .hero-content {
@@ -105,7 +114,7 @@ body {
     -webkit-text-fill-color: transparent;
     background-clip: text;
     animation: fadeInUp 1s ease-out;
-    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
 }
 
 .hero p {
@@ -113,7 +122,7 @@ body {
     margin-bottom: 2rem;
     color: #fff;
     animation: fadeInUp 1s ease-out 0.2s both;
-    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
 }
 
 .cta-button {
@@ -139,6 +148,7 @@ body {
         opacity: 0;
         transform: translateY(30px);
     }
+
     to {
         opacity: 1;
         transform: translateY(0);
@@ -152,7 +162,7 @@ body {
 }
 
 .section:nth-of-type(2) {
-    background: 
+    background:
         linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)),
         url('./immagini/oratoriofrontale.jpg') center/cover no-repeat;
 }
@@ -218,7 +228,7 @@ body {
 
 .feature-icon {
     font-size: 2rem;
-    margin-bottom: 1rem;  
+    margin-bottom: 1rem;
     /* color: transparent;
     -webkit-text-fill-color: transparent;
     -webkit-text-stroke-width: 2px;
@@ -227,7 +237,8 @@ body {
 
 .programmazione-container {
     display: flex;
-    flex-wrap: wrap;       /* <-- Aggiunto (permetti ai film di andare a capo) */
+    flex-wrap: wrap;
+    /* <-- Aggiunto (permetti ai film di andare a capo) */
     justify-content: center;
     gap: 2rem;
     justify-content: center;
@@ -240,10 +251,13 @@ body {
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
     transition: all 0.3s ease;
     border: 2px solid transparent;
-    flex-basis: 380px;  /* La nostra larghezza minima (sostituisce il 'min' di minmax) */
-    flex-grow: 1;       /* Permetti di crescere (sostituisce '1fr' di minmax) */
+    flex-basis: 300px;
+    /* La nostra larghezza minima (sostituisce il 'min' di minmax) */
+    flex-grow: 1;
+    /* Permetti di crescere (sostituisce '1fr' di minmax) */
     flex-shrink: 0;
-    max-width: 380px;   /* Evita che un film singolo diventi GIGANTE */
+    max-width: 30 0px;
+    /* Evita che un film singolo diventi GIGANTE */
 }
 
 .film-card:hover {
@@ -254,7 +268,7 @@ body {
 
 .film-poster {
     width: 100%;
-    height: 420px;
+    aspect-ratio: 2/3;
     position: relative;
     overflow: hidden;
     background: linear-gradient(45deg, #ff6b35, #2a5298);
@@ -343,12 +357,12 @@ body {
 }
 
 .no-showings {
-    color: #ff6b35;      
-    font-style: normal;   
+    color: #ff6b35;
+    font-style: normal;
     text-align: center;
-    padding: 3.3rem 1rem; 
-    font-size: 1.75rem;    
-    font-weight: bold;    
+    padding: 3.3rem 1rem;
+    font-size: 1.75rem;
+    font-weight: bold;
 }
 
 .contact-info {
@@ -473,8 +487,15 @@ body {
 }
 
 @keyframes float {
-    0%, 100% { transform: translateY(0) rotate(0deg); }
-    50% { transform: translateY(-20px) rotate(180deg); }
+
+    0%,
+    100% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(-20px) rotate(180deg);
+    }
 }
 
 .mobile-menu {
@@ -494,7 +515,7 @@ body {
 /* --- Stili per Badge Prima Visione --- */
 .premiere-badge {
     position: absolute;
-    top: 340px;
+    bottom: 100px;
     left: 15px;
     background: linear-gradient(45deg, #ff6b35, #ffd93d);
     color: white;
@@ -511,7 +532,8 @@ body {
 .download-poster-button {
     display: inline-block;
     padding: 0.8rem 1.5rem;
-    background: linear-gradient(45deg, #2a5298, #1e3c72); /* Colore blu coordinato */
+    background: linear-gradient(45deg, #2a5298, #1e3c72);
+    /* Colore blu coordinato */
     color: white;
     text-decoration: none;
     border-radius: 25px;
@@ -520,8 +542,10 @@ body {
     border: none;
     cursor: pointer;
     text-align: center;
-    margin: 0 auto 2.5rem auto; /* Centra e distanzia */
-    display: block; /* Per centrarlo */
+    margin: 0 auto 2.5rem auto;
+    /* Centra e distanzia */
+    display: block;
+    /* Per centrarlo */
     width: fit-content;
 }
 
@@ -589,23 +613,28 @@ body {
 
 /* --- Stili per il Menu Dropdown (Desktop) --- */
 .dropdown {
-    position: relative; /* Contenitore per il menu */
+    position: relative;
+    /* Contenitore per il menu */
 }
 
 .dropdown-toggle span {
-    font-size: 0.7rem; /* Stile per la freccetta */
+    font-size: 0.7rem;
+    /* Stile per la freccetta */
     vertical-align: middle;
     transition: transform 0.3s ease;
 }
 
 .dropdown:hover .dropdown-toggle span {
-    transform: rotate(180deg); /* Ruota la freccia in hover */
+    transform: rotate(180deg);
+    /* Ruota la freccia in hover */
 }
 
 .dropdown-menu {
-    display: none; /* Nascosto di default */
+    display: none;
+    /* Nascosto di default */
     position: absolute;
-    top: 100%; /* Appare subito sotto */
+    top: 100%;
+    /* Appare subito sotto */
     left: 0;
     background: white;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
@@ -622,7 +651,8 @@ body {
 }
 
 .dropdown:hover .dropdown-menu {
-    display: block; /* Visibile in hover sul genitore .dropdown */
+    display: block;
+    /* Visibile in hover sul genitore .dropdown */
     opacity: 1;
     visibility: visible;
     transform: translateY(0);
@@ -635,7 +665,8 @@ body {
 
 .dropdown-menu a {
     display: block;
-    padding: 0.75rem 1.5rem; /* Più padding per i link del dropdown */
+    padding: 0.75rem 1.5rem;
+    /* Più padding per i link del dropdown */
     color: #333;
     border-radius: 0;
     width: 100%;
@@ -643,9 +674,11 @@ body {
 }
 
 .dropdown-menu a:hover {
-    background: linear-gradient(45deg, #ff6b35, #ffd93d); /* Usa lo stesso hover dei nav-links */
+    background: linear-gradient(45deg, #ff6b35, #ffd93d);
+    /* Usa lo stesso hover dei nav-links */
     color: white;
-    transform: none; /* Rimuove il translateY(-2px) */
+    transform: none;
+    /* Rimuove il translateY(-2px) */
 }
 
 
@@ -674,7 +707,8 @@ body {
 .gallery-item img {
     width: 100%;
     height: 100%;
-    object-fit: cover; /* Mantiene le proporzioni e riempie lo spazio */
+    object-fit: cover;
+    /* Mantiene le proporzioni e riempie lo spazio */
     object-position: center;
 }
 
@@ -692,7 +726,7 @@ body {
         border-radius: 10px;
         z-index: 1001;
     }
-    
+
     .nav-links.active {
         display: flex;
     }
@@ -700,20 +734,20 @@ body {
     .mobile-menu {
         display: flex;
     }
-    
+
     .hero h1 {
         font-size: 2.5rem;
     }
-    
+
     .hero p {
         font-size: 1.2rem;
     }
-    
+
     .section-title {
         font-size: 2rem;
     }
 
-     .header {
+    .header {
         padding: 1rem 2rem;
     }
 
@@ -725,25 +759,29 @@ body {
         text-align: center;
         position: relative;
         overflow: hidden;
-        background: 
-        linear-gradient(135deg, rgba(30, 60, 114, 0.9), rgba(42, 82, 152, 0.8), rgba(255, 107, 53, 0.7)),
-        url('./immagini/oratoriolaterale.jpg') center/cover no-repeat;
+        background:
+            linear-gradient(135deg, rgba(30, 60, 114, 0.9), rgba(42, 82, 152, 0.8), rgba(255, 107, 53, 0.7)),
+            url('./immagini/oratoriolaterale.jpg') center/cover no-repeat;
         /* display: none !important; */
     }
 
     .film-card {
         /* Sblocca le dimensioni rigide del desktop */
-        flex-basis: auto; 
-        flex-shrink: 1; /* La card può rimpicciolirsi */
-        
+        flex-basis: auto;
+        flex-shrink: 1;
+        /* La card può rimpicciolirsi */
+
         /* Definisci una larghezza per il telefono */
-        width: 90%;       /* Occupa il 90% dello spazio disponibile */
-        max-width: 330px; /* Non diventare mai troppo gigante */
-        
+        width: 90%;
+        /* Occupa il 90% dello spazio disponibile */
+        max-width: 330px;
+        /* Non diventare mai troppo gigante */
+
         /* Centra la card */
         margin-left: auto;
         margin-right: auto;
-        margin-bottom: 2rem; /* Spazio tra una card e l'altra */
+        margin-bottom: 2rem;
+        /* Spazio tra una card e l'altra */
     }
 
     .container {
@@ -752,39 +790,39 @@ body {
 }
 
 .contributi-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin-top: 2rem;
-  background: rgba(255, 255, 255, 0.95);
-  border-radius: 10px;
-  overflow: hidden;
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 2rem;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
 }
 
 .contributi-table th,
 .contributi-table td {
-  padding: 1rem;
-  text-align: left;
-  border-bottom: 1px solid #ddd;
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
 }
 
 .contributi-table thead {
-  background: linear-gradient(45deg, #ff6b35, #ffd93d);
-  color: white;
+    background: linear-gradient(45deg, #ff6b35, #ffd93d);
+    color: white;
 }
 
 .contributi-table tr:last-child td {
-  border-bottom: none;
+    border-bottom: none;
 }
 
 .contributi-table td strong {
-  color: #2a5298;
+    color: #2a5298;
 }
 
 .date-location {
-  text-align: right;
-  margin-top: 2rem;
-  font-style: oblique;
-  font-weight: 500;
-  color: black;
+    text-align: right;
+    margin-top: 2rem;
+    font-style: oblique;
+    font-weight: 500;
+    color: black;
 }
