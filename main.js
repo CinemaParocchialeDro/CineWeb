@@ -174,6 +174,19 @@ const films = [
         ],
         bookingUrl: "https://ticket.cinebot.it/dro/",
         note: "PROSSIMAMENTE"
+    },
+
+     {
+        title: "CAMBIARE L'ACQUA AI FIORI",
+        genre: "Drammatico, Sentimentale",
+        duration: "132 min",
+        poster: "immagini/fiori.jpg",
+        showings: [
+            
+                  
+        ],
+        bookingUrl: "https://ticket.cinebot.it/dro/",
+        note: "PROSSIMAMENTE"
     }
     
 ];
