@@ -189,11 +189,12 @@ const films = [
         poster: "immagini/ASTERIX.jpg",
         showings: [
 
-       
+            { date: "2027-02-20", time: "21.00" },
+            { date: "2027-02-21", time: "21.00" },
                      
         ],
         bookingUrl: "https://ticket.cinebot.it/dro/",
-        note: "PROSSIMAMENTE"
+        note: ""
     },
 
       {
@@ -215,6 +216,7 @@ const films = [
         genre: "Animazione, Family",
         duration: "88 min",
         poster: "immagini/era.jpg",
+        isPremiere: true,
         showings: [
 
        
