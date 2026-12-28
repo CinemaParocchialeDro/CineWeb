@@ -53,21 +53,6 @@ const films = [
     },
     
      {
-        title: "ANGRY BIRDS 3 : TERREMOTO IN FAMIGLIA",
-        genre: "Animazione",
-        duration: "90 min",
-        poster: "immagini/ANGRY BIRDS.jpg",
-        showings: [
-            
-          { date: "2027-01-09", time: "16.30" },
-          { date: "2027-01-10", time: "17.30" },      
-           
-        ],
-        bookingUrl: "https://ticket.cinebot.it/dro/",
-        note: ""
-    },
-
-     {
         title: "IL RE DEI RE",
         genre: "Animazione",
         duration: "104 min",
@@ -105,6 +90,21 @@ const films = [
             { date: "2027-01-06", time: "21.00" },
             { date: "2027-01-09", time: "21.00" },
                   
+        ],
+        bookingUrl: "https://ticket.cinebot.it/dro/",
+        note: ""
+    },
+    
+     {
+        title: "ANGRY BIRDS 3 : TERREMOTO IN FAMIGLIA",
+        genre: "Animazione",
+        duration: "90 min",
+        poster: "immagini/ANGRY BIRDS.jpg",
+        showings: [
+            
+          { date: "2027-01-09", time: "16.30" },
+          { date: "2027-01-10", time: "17.30" },      
+           
         ],
         bookingUrl: "https://ticket.cinebot.it/dro/",
         note: ""
