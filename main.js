@@ -208,6 +208,20 @@ const films = [
         ],
         bookingUrl: "https://ticket.cinebot.it/dro/",
         note: "PROSSIMAMENTE"
+    },
+
+    {
+        title: "L'ERA GLACIALE PUNTO DI EBOLLIZIONE",
+        genre: "Animazione, Family",
+        duration: "88 min",
+        poster: "immagini/era.jpg",
+        showings: [
+
+       
+                     
+        ],
+        bookingUrl: "https://ticket.cinebot.it/dro/",
+        note: "PROSSIMAMENTE"
     }
     
     
