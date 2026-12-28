@@ -15,8 +15,6 @@ function GalleryWorkInProgress() {
 // Per cercare la copertina dei film: http://www.impawards.com/
 const films = [
 
-   
-    
     
 
          {
@@ -110,7 +108,7 @@ const films = [
         note: ""
     },
 
-    {
+     {
         title: "LA NOTTE DELLE FRAGOLE",
         genre: "Commedia",
         duration: "91 min",
@@ -125,7 +123,7 @@ const films = [
         note: ""
     },
 
-    {
+       {
         title: "BENTORNATI AL SUD",
         genre: "Commedia",
         duration: "90 min",
@@ -139,6 +137,9 @@ const films = [
         bookingUrl: "https://ticket.cinebot.it/dro/",
         note: ""
     },
+
+   
+
 
     {
         title: "I SWEAR - E' PIU FORTE DI ME",
