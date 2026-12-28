@@ -224,6 +224,20 @@ const films = [
         ],
         bookingUrl: "https://ticket.cinebot.it/dro/",
         note: "PROSSIMAMENTE"
+    },
+
+      {
+        title: "LORDS OF WAR",
+        genre: "Thriller",
+        duration: "100 min",
+        poster: "immagini/WAR lord.jpg",
+        showings: [
+
+       
+                     
+        ],
+        bookingUrl: "https://ticket.cinebot.it/dro/",
+        note: "PROSSIMAMENTE"
     }
     
     
