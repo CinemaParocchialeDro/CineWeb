@@ -108,21 +108,6 @@ const films = [
         note: ""
     },
 
-     {
-        title: "LA NOTTE DELLE FRAGOLE",
-        genre: "Commedia",
-        duration: "91 min",
-        poster: "immagini/fragole.jpg",
-        showings: [
-
-            { date: "2027-01-16", time: "21.00" },
-            { date: "2027-01-24", time: "21.00" },
-                  
-        ],
-        bookingUrl: "https://ticket.cinebot.it/dro/",
-        note: ""
-    },
-
        {
         title: "BENTORNATI AL SUD",
         genre: "Commedia",
@@ -130,16 +115,28 @@ const films = [
         poster: "immagini/sud2.jfif",
         showings: [
             
-            { date: "2027-01-17", time: "21.00" },
+            { date: "2027-01-16", time: "21.00" },
             { date: "2027-01-23", time: "21.00" },
             
         ],
         bookingUrl: "https://ticket.cinebot.it/dro/",
         note: ""
     },
+    
+     {
+        title: "LA NOTTE DELLE FRAGOLE",
+        genre: "Commedia",
+        duration: "91 min",
+        poster: "immagini/fragole.jpg",
+        showings: [
 
-   
-
+            { date: "2027-01-17", time: "21.00" },
+            { date: "2027-01-24", time: "21.00" },
+                  
+        ],
+        bookingUrl: "https://ticket.cinebot.it/dro/",
+        note: ""
+    },
 
     {
         title: "I SWEAR - E' PIU FORTE DI ME",
