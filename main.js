@@ -17,23 +17,7 @@ const films = [
 
    
     
-    {
-        title: "DUNE - PARTE TRE",
-        genre: "Azione, Drammatico, Fantascienza",
-        duration: "150 min",
-        poster: "immagini/DUNE-PARTE-3.jpeg",
-        isPremiere: true,
-        showings: [
-
-            { date: "2026-12-19", time: "21.00" },
-            { date: "2026-12-20", time: "17.30" },
-            { date: "2026-12-26", time: "21.00" },
-            { date: "2026-12-27", time: "21.00" },
-                      
-        ],
-        bookingUrl: "https://ticket.cinebot.it/dro/",
-        note: ""
-    },
+    
 
          {
         title: "JUMANJI: OPEN WORLD",
@@ -43,9 +27,7 @@ const films = [
         isPremiere: true,
         showings: [
 
-            { date: "2026-12-25", time: "21.00" },
-            { date: "2026-12-26", time: "16.30" },
-            { date: "2026-12-27", time: "17.30" },
+           
             { date: "2027-01-02", time: "16.30" },
             { date: "2027-01-03", time: "21.00" },
                      
@@ -91,11 +73,12 @@ const films = [
         duration: "104 min",
         poster: "immagini/re dei re.jfif",
         showings: [
-            
+
+            { date: "2027-01-05", time: "17.30" },
                   
         ],
         bookingUrl: "https://ticket.cinebot.it/dro/",
-        note: "PROSSIMAMENTE"
+        note: ""
     },
 
     {
@@ -105,10 +88,11 @@ const films = [
         poster: "immagini/gioia-dolore.jpg",
         showings: [
             
-                  
+            { date: "2027-01-05", time: "21.00" },
+            { date: "2027-01-10", time: "21.00" },
         ],
         bookingUrl: "https://ticket.cinebot.it/dro/",
-        note: "PROSSIMAMENTE"
+        note: ""
     },
 
     {
@@ -117,11 +101,13 @@ const films = [
         duration: "97 min",
         poster: "immagini/salute2.jpeg",
         showings: [
-            
+
+            { date: "2027-01-06", time: "21.00" },
+            { date: "2027-01-09", time: "21.00" },
                   
         ],
         bookingUrl: "https://ticket.cinebot.it/dro/",
-        note: "PROSSIMAMENTE"
+        note: ""
     },
 
     {
@@ -130,11 +116,13 @@ const films = [
         duration: "91 min",
         poster: "immagini/fragole.jpg",
         showings: [
-            
+
+            { date: "2027-01-16", time: "21.00" },
+            { date: "2027-01-24", time: "21.00" },
                   
         ],
         bookingUrl: "https://ticket.cinebot.it/dro/",
-        note: "PROSSIMAMENTE"
+        note: ""
     },
 
     {
@@ -144,10 +132,12 @@ const films = [
         poster: "immagini/sud2.jfif",
         showings: [
             
-                  
+            { date: "2027-01-17", time: "21.00" },
+            { date: "2027-01-23", time: "21.00" },
+            
         ],
         bookingUrl: "https://ticket.cinebot.it/dro/",
-        note: "PROSSIMAMENTE"
+        note: ""
     },
 
     {
@@ -157,10 +147,11 @@ const films = [
         poster: "immagini/i swear.jfif",
         showings: [
             
-                  
+            { date: "2027-01-18", time: "21.00" },
+        
         ],
         bookingUrl: "https://ticket.cinebot.it/dro/",
-        note: "PROSSIMAMENTE"
+        note: ""
     },
 
     {
@@ -170,10 +161,12 @@ const films = [
         poster: "immagini/minorati.jpg",
         showings: [
             
-                  
+            { date: "2027-01-30", time: "21.00" },
+            { date: "2027-01-31", time: "21.00" },
+            
         ],
         bookingUrl: "https://ticket.cinebot.it/dro/",
-        note: "PROSSIMAMENTE"
+        note: ""
     },
 
      {
@@ -183,10 +176,12 @@ const films = [
         poster: "immagini/fiori.jpg",
         showings: [
             
-                  
+            { date: "2027-02-01", time: "21.00" },
+          
+            
         ],
         bookingUrl: "https://ticket.cinebot.it/dro/",
-        note: "PROSSIMAMENTE"
+        note: ""
     }
     
 ];
