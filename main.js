@@ -194,7 +194,22 @@ const films = [
         ],
         bookingUrl: "https://ticket.cinebot.it/dro/",
         note: "PROSSIMAMENTE"
+    },
+
+      {
+        title: "BIANCO",
+        genre: "Drammatico",
+        duration: "120 min",
+        poster: "immagini/bianco.jpg",
+        showings: [
+
+       
+                     
+        ],
+        bookingUrl: "https://ticket.cinebot.it/dro/",
+        note: "PROSSIMAMENTE"
     }
+    
     
 ];
 
