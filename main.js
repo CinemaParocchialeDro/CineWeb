@@ -204,11 +204,11 @@ const films = [
         poster: "immagini/bianco.jpg",
         showings: [
 
-       
+       { date: "2027-03-01", time: "21.00" },
                      
         ],
         bookingUrl: "https://ticket.cinebot.it/dro/",
-        note: "PROSSIMAMENTE"
+        note: ""
     },
 
     {
