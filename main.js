@@ -180,6 +180,20 @@ const films = [
         ],
         bookingUrl: "https://ticket.cinebot.it/dro/",
         note: ""
+    },
+
+      {
+        title: "ASTERIX E IL REGNO DI NUBIA",
+        genre: "Animazione",
+        duration: "86 min",
+        poster: "immagini/ASTERIX.jpg",
+        showings: [
+
+       
+                     
+        ],
+        bookingUrl: "https://ticket.cinebot.it/dro/",
+        note: "PROSSIMAMENTE"
     }
     
 ];
