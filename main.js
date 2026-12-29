@@ -15,24 +15,7 @@ function GalleryWorkInProgress() {
 // Per cercare la copertina dei film: http://www.impawards.com/
 const films = [
 
-    
-
-         {
-        title: "JUMANJI: OPEN WORLD",
-        genre: "Avventura, Commedia, Family",
-        duration: "117 min",
-        poster: "immagini/giumangi.jpg",
-        isPremiere: true,
-        showings: [
-
-           
-            { date: "2027-01-02", time: "16.30" },
-            { date: "2027-01-03", time: "21.00" },
-                     
-        ],
-        bookingUrl: "https://ticket.cinebot.it/dro/",
-        note: ""
-    },   
+   
     
     {
         title: "AVENGERS: DOOMSDAY",
@@ -45,6 +28,23 @@ const films = [
           { date: "2027-01-02", time: "21.00" },
           { date: "2027-01-03", time: "17.30" },      
            
+        ],
+        bookingUrl: "https://ticket.cinebot.it/dro/",
+        note: ""
+    },
+
+    {
+        title: "JUMANJI: OPEN WORLD",
+        genre: "Avventura, Commedia, Family",
+        duration: "117 min",
+        poster: "immagini/giumangi.jpg",
+        isPremiere: true,
+        showings: [
+
+           
+            { date: "2027-01-02", time: "16.30" },
+            { date: "2027-01-03", time: "21.00" },
+                     
         ],
         bookingUrl: "https://ticket.cinebot.it/dro/",
         note: ""
